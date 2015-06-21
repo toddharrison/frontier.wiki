@@ -21,11 +21,11 @@ Make sure you're in the world you want to set and enter the coordinates that you
 That's it. Try another `/frontier info` and you should see the coordinates of your managed world. The next time your server is restarted, the extra region files generated outside this area will be purged.
 
 ## Optional Reset Method
-If you would prefer to reset the frontier without resetting the server, you can issue the following commands from the server console:
+If you would prefer to reset the frontier without resetting the server, you can issue the following commands from the game console (when in a different world):
 
-    unloadworld world_DOMAIN
-    /frontier reset (from within the game only)
-    reloadworld world_DOMAIN
+    /unloadworld world_DOMAIN
+    /frontier reset
+    /reloadworld world_DOMAIN
 
 **WARNINGS:**
 * If the version of the server world and current minecraft platform are not the same, the generated areas of the frontier will not match.
