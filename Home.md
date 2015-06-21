@@ -24,7 +24,7 @@ That's it. Try another `/frontier info` and you should see the coordinates of yo
 If you would prefer to reset the frontier without resetting the server, you can issue the following commands from the server console:
 
     unloadworld world_DOMAIN
-    frontier reset
+    /frontier reset (from within the game only)
     reloadworld world_DOMAIN
 
 **WARNINGS:**
